@@ -1,0 +1,11 @@
+# Secrets & environment variables
+.env
+.env.*
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+__pycache__/
+*.pyc
